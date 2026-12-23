@@ -1,4 +1,4 @@
-<h1 align="center">Halo, saya Mohamad Alda 👋</h1>
+<h1 align="center">Hi there, I'm Mohamad Alda 👋</h1>
 
 <p align="center">
   <b>Software Developer</b> · Web · Mobile · Backend API · DevSecOps

@@ -20,19 +20,17 @@ I work in Agile teams and care about shipping software that is secure and mainta
 
 ---
 
-### Tech Stack
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,golang,rust,python,react,html,css,js,ts,vite,tailwind,vue,nextjs,flutter,dart,docker,git,github,linux,mysql,mongodb,postgres,postman" alt="Tech stack">
-</p>
+### Tech Stack
 
 | Area | Teknologi |
 |---|---|
-| Backend | PHP, Golang, Rust, Laravel, CodeIgniter, Python |
-| Frontend | React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, Vue |
-| Database | MySql, PostgreSQL, MongoDB |
-| Mobile | Flutter, Dart, Firebase |
-| DevSecOps | Docker, Git, Linux |
+| Backend | <img src="https://skillicons.dev/icons?i=php,laravel,golang,rust,python,postman" alt="Tech stack"> |
+| Frontend | <img src="https://skillicons.dev/icons?i=html,css,js,ts,vite,tailwind,vue,nextjs" alt="Tech stack">|
+| Database | <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" alt="Tech stack">|
+| Mobile |<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" alt="Tech stack">|
+| DevSecOps |<img src="https://skillicons.dev/icons?i=docker,git,github,linux" alt="Tech stack">|
 
 ---
 
